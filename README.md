@@ -1,5 +1,8 @@
 # nsenter Cookbook
 
+> [!WARNING]
+> This repository is deprecated and will no longer be maintained.
+
 This cookbook install the tool `nsenter` from
 the util-linux package:
 
